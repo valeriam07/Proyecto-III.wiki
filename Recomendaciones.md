@@ -1,1 +1,8 @@
-Recomendaciones
+_Recomendaciones_
+
+-A la hora de soldar es fundamental saber que tipo de soldadura hacer, al tener que hacer un circuito grande hay pistas que se pueden llegar a cruzar y causar un corto circuito por eso en necesario combinar tecnicas o crear una tarjeta la cual tenga las pistas bien definidas y ordenadas para cuidar el circuito, tambien es importante saber la sensibilidad de los componentes, hay componentes que son más delicados que otros y al tratar de soldarlos se pueden dañar, los holders son bases especiales para los componentes al usarlas se resguarda el componente pues es el holder el que se solda y no el componente. 
+
+-En la programación fue requerido un proceso de investigacíon ardúo , ya no era solo funciones, este proyecto incluía una parte gráfica y tambien requería la creación de una base de datos -prácticas que debíamos aprender-. Nosotras decidimos hacer la base de datos en SQLite y la interfaz gráfica con Tkinter y requirío de mucha observación y análisis.
+Además de Programar con nuevas herramientas se tuvo que aprender a unificarlas; de la parte de circuitería al arduino, del arduino al servidor(pyhton), del servidor(python) a la interfaz gráfica(python) y de la interfaz a SQlite y viceversa. Por eso se recomienda estudiar y entender lo que se desea hacer para luego poder investigar debidamente.
+
+-Por último se recomienda pedir ayuda si se necesita, ofrecerla y ayudar al que este en apuros con algo que nosotras ya habíamos, muchos de los problemas que se dieron se pudieron solucionar con más rapidez si se hubiera pedido ayuda en el momento, tambien nos sucedio que varias personas solicitaron nuestra ayuda y ayudamos en lo que pudimos, siempre será una recomendación tener actitudes solidarias.
