@@ -1,15 +1,12 @@
 ### _**Conclusiones**_
 
 **1.** 
-
 Con este Proyecto logramos aprender nuevas formas de programar y a ver la programación como algo más que solo un proceso lógico, sino tambien un proceso sumamente creativo desde el punto de vista gráfico y resolutivo para programación y electrónica.
 
 
 **2.** 
-
 Para lograr el trabajo se requiere constancia, no se puede lograr de la noche a la mañana requiere horas de investigación y trabajo para lograr el objetivo de la mejor manera posible
 
 
 **3.** 
-
 El tiempo extra nunca estaría de más para poder perfeccionar el trabajo, siempre hay uno que otro detalle que puede mejorarse, esto no solo para lograr el objetivo sino para estar satisfechas con el resultado final.
