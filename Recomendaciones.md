@@ -1,4 +1,4 @@
-_Recomendaciones_
+**_Recomendaciones_**
 
 -A la hora de soldar es fundamental saber que tipo de soldadura hacer, al tener que hacer un circuito grande hay pistas que se pueden llegar a cruzar y causar un corto circuito por eso en necesario combinar tecnicas o crear una tarjeta la cual tenga las pistas bien definidas y ordenadas para cuidar el circuito, tambien es importante saber la sensibilidad de los componentes, hay componentes que son más delicados que otros y al tratar de soldarlos se pueden dañar, los holders son bases especiales para los componentes al usarlas se resguarda el componente pues es el holder el que se solda y no el componente. 
 
