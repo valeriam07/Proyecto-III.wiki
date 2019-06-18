@@ -1,4 +1,4 @@
-**Conclusiones**
+_**Conclusiones**_
 
 **1.** Con este Proyecto logramos aprender nuevas formas de programar y a ver la programación como algo más que solo un proceso lógico, sino tambien un proceso sumamente creativo desde el punto de vista gráfico y resolutivo para programación y electrónica.
 
