@@ -1,13 +1,14 @@
-_**introducción**_
+### _**Introducción**_
 
 El proyecto II consistía en en control del carro y su telemetría, el proyecto III, además de eso, incluye lo que es una escudería, en las competencias de automoviles se maneja gran cantidad de datos respecto a cada piloto, automovil, temporada, victorias entre otros, estos datos requieren un ordenamiento así como una forma de poder observar dichos resultados. El proyecto III incluye tanto control, manejo y ordenamiento de datos asímismo una interfaz gráfica.
 
-_Objetivos Generales_
+
+**_Objetivos Generales_**
 
 
 -Desarrollar un Software que controle el carro contruido en el proyecto II con los principios de telemetría un una nueva interfaz grafica para su uso.
 
-_Objetivos Específicos_
+**_Objetivos Específicos_**
 
 -Crear un software que incluya los principios aprendidos en clase (recursión e iteración por ejemplo)
 
